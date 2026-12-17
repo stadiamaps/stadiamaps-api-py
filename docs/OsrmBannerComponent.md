@@ -7,6 +7,9 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **text** | **str** |  | [optional] 
 **type** | **str** |  | [optional] 
+**directions** | **List[str]** | For a &#x60;lane&#x60; component, the directions indicated for the lane, such as &#x60;[\&quot;straight\&quot;, \&quot;left\&quot;]&#x60;. | [optional] 
+**active** | **bool** | For a &#x60;lane&#x60; component, true if this lane is recommended for the upcoming maneuver. | [optional] 
+**active_direction** | **str** | For a &#x60;lane&#x60; component, the single direction to follow from this lane for the upcoming maneuver. Present for recommended lanes and usable alternatives. | [optional] 
 
 ## Example
 

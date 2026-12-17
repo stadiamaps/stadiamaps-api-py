@@ -3,6 +3,8 @@
 
 ## Enum
 
+* `AR_MINUS_SA` (value: `'ar-SA'`)
+
 * `BG_MINUS_BG` (value: `'bg-BG'`)
 
 * `CA_MINUS_ES` (value: `'ca-ES'`)
@@ -14,6 +16,8 @@
 * `DE_MINUS_DE` (value: `'de-DE'`)
 
 * `EL_MINUS_GR` (value: `'el-GR'`)
+
+* `EN_MINUS_AU` (value: `'en-AU'`)
 
 * `EN_MINUS_GB` (value: `'en-GB'`)
 
@@ -29,6 +33,8 @@
 
 * `FR_MINUS_FR` (value: `'fr-FR'`)
 
+* `HE_MINUS_IL` (value: `'he-IL'`)
+
 * `HI_MINUS_IN` (value: `'hi-IN'`)
 
 * `HU_MINUS_HU` (value: `'hu-HU'`)
@@ -36,6 +42,10 @@
 * `IT_MINUS_IT` (value: `'it-IT'`)
 
 * `JA_MINUS_JP` (value: `'ja-JP'`)
+
+* `KO_MINUS_KR` (value: `'ko-KR'`)
+
+* `MN_MINUS_MN` (value: `'mn-MN'`)
 
 * `NB_MINUS_NO` (value: `'nb-NO'`)
 
@@ -60,6 +70,10 @@
 * `TR_MINUS_TR` (value: `'tr-TR'`)
 
 * `UK_MINUS_UA` (value: `'uk-UA'`)
+
+* `VI_MINUS_VN` (value: `'vi-VN'`)
+
+* `ZH_MINUS_CN` (value: `'zh-CN'`)
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

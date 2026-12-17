@@ -5,6 +5,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**location_index** | **int** | Index of the input location for a location feature. | [optional] 
+**type** | **str** | Identifies the coordinates represented by a location feature. | [optional] 
 **fill_color** | **str** |  | [optional] 
 **opacity** | **float** |  | [optional] 
 **fill** | **str** |  | [optional] 

@@ -5,8 +5,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**text** | **str** |  | [optional] 
-**code** | **int** |  | [optional] 
+**text** | **str** |  | 
+**code** | **int** |  | 
 
 ## Example
 

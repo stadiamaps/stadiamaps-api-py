@@ -5,8 +5,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**indications** | **List[str]** | A list of indication (e.g. marking on the road) specifying the turn lane. A road can have multiple indications (e.g. an arrow pointing straight and left). | 
-**valid** | **bool** | True if the lane is a valid choice for the current maneuver. | 
+**indications** | **List[str]** | Directions indicated for this lane, as strings. A single lane can have multiple indications, such as &#x60;[\&quot;straight\&quot;, \&quot;left\&quot;]&#x60;. | 
+**active** | **bool** | True if this lane is recommended for the current maneuver. | 
+**valid** | **bool** | True if this lane can be used for the current maneuver. Every active lane is valid, and other valid lanes are usable alternatives. | 
+**valid_indication** | **str** | The single direction to follow from this lane for the current maneuver, such as &#x60;left&#x60;. Present for valid lanes, including active ones. | [optional] 
 
 ## Example
 

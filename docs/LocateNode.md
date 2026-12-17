@@ -7,16 +7,21 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **lat** | **float** | The latitude of a point in the shape. | 
 **lon** | **float** | The longitude of a point in the shape. | 
+**elevation** | **float** | Node elevation in meters. | [optional] 
 **traffic_signal** | **bool** |  | [optional] 
 **type** | [**NodeType**](NodeType.md) |  | [optional] 
 **node_id** | [**NodeId**](NodeId.md) |  | [optional] 
 **access** | [**Access**](Access.md) |  | [optional] 
 **edge_count** | **int** |  | [optional] 
+**tagged_access** | **bool** | Whether access is directly tagged, rather than inferred by defaults. | [optional] 
 **administrative** | [**Administrative**](Administrative.md) |  | [optional] 
 **intersection_type** | **str** |  | [optional] 
 **density** | **int** |  | [optional] 
 **local_edge_count** | **int** |  | [optional] 
 **mode_change** | **bool** |  | [optional] 
+**drive_on_right** | **bool** |  | [optional] 
+**private_access** | **bool** | Whether the node is tagged as private. | [optional] 
+**named_intersection** | **bool** | Whether the intersection at this node is named. | [optional] 
 
 ## Example
 

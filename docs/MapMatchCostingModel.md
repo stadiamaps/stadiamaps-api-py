@@ -29,8 +29,6 @@
 
 * `BICYCLE` (value: `'bicycle'`)
 
-* `BIKESHARE` (value: `'bikeshare'`)
-
 * `MOTOR_SCOOTER` (value: `'motor_scooter'`)
 
 * `MOTORCYCLE` (value: `'motorcycle'`)

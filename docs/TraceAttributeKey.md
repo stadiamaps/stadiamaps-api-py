@@ -9,6 +9,12 @@
 
 * `EDGE_DOT_SPEED` (value: `'edge.speed'`)
 
+* `EDGE_DOT_SPEED_TYPE` (value: `'edge.speed_type'`)
+
+* `EDGE_DOT_SPEEDS_FADED` (value: `'edge.speeds_faded'`)
+
+* `EDGE_DOT_SPEEDS_NON_FADED` (value: `'edge.speeds_non_faded'`)
+
 * `EDGE_DOT_ROAD_CLASS` (value: `'edge.road_class'`)
 
 * `EDGE_DOT_BEGIN_HEADING` (value: `'edge.begin_heading'`)
@@ -61,6 +67,12 @@
 
 * `EDGE_DOT_WAY_ID` (value: `'edge.way_id'`)
 
+* `EDGE_DOT_BEGIN_OSM_NODE_ID` (value: `'edge.begin_osm_node_id'`)
+
+* `EDGE_DOT_END_OSM_NODE_ID` (value: `'edge.end_osm_node_id'`)
+
+* `EDGE_DOT_CURVATURE` (value: `'edge.curvature'`)
+
 * `EDGE_DOT_WEIGHTED_GRADE` (value: `'edge.weighted_grade'`)
 
 * `EDGE_DOT_MAX_UPWARD_GRADE` (value: `'edge.max_upward_grade'`)
@@ -77,6 +89,8 @@
 
 * `EDGE_DOT_SAC_SCALE` (value: `'edge.sac_scale'`)
 
+* `EDGE_DOT_SHOULDER` (value: `'edge.shoulder'`)
+
 * `EDGE_DOT_SIDEWALK` (value: `'edge.sidewalk'`)
 
 * `EDGE_DOT_DENSITY` (value: `'edge.density'`)
@@ -86,6 +100,16 @@
 * `EDGE_DOT_TRUCK_SPEED` (value: `'edge.truck_speed'`)
 
 * `EDGE_DOT_TRUCK_ROUTE` (value: `'edge.truck_route'`)
+
+* `EDGE_DOT_COUNTRY_CROSSING` (value: `'edge.country_crossing'`)
+
+* `EDGE_DOT_FORWARD` (value: `'edge.forward'`)
+
+* `EDGE_DOT_TRAFFIC_SIGNAL` (value: `'edge.traffic_signal'`)
+
+* `EDGE_DOT_HOV_TYPE` (value: `'edge.hov_type'`)
+
+* `EDGE_DOT_LEVELS` (value: `'edge.levels'`)
 
 * `NODE_DOT_INTERSECTING_EDGE_DOT_BEGIN_HEADING` (value: `'node.intersecting_edge.begin_heading'`)
 
@@ -109,9 +133,15 @@
 
 * `NODE_DOT_TYPE` (value: `'node.type'`)
 
+* `NODE_DOT_TRAFFIC_SIGNAL` (value: `'node.traffic_signal'`)
+
 * `NODE_DOT_FORK` (value: `'node.fork'`)
 
 * `NODE_DOT_TIME_ZONE` (value: `'node.time_zone'`)
+
+* `NODE_DOT_TRANSITION_TIME` (value: `'node.transition_time'`)
+
+* `NODE_DOT_STOP_IMPACT` (value: `'node.stop_impact'`)
 
 * `OSM_CHANGESET` (value: `'osm_changeset'`)
 
@@ -138,6 +168,20 @@
 * `MATCHED_DOT_DISTANCE_ALONG_EDGE` (value: `'matched.distance_along_edge'`)
 
 * `MATCHED_DOT_DISTANCE_FROM_TRACE_POINT` (value: `'matched.distance_from_trace_point'`)
+
+* `CONFIDENCE_SCORE` (value: `'confidence_score'`)
+
+* `SHAPE_ATTRIBUTES_DOT_TIME` (value: `'shape_attributes.time'`)
+
+* `SHAPE_ATTRIBUTES_DOT_LENGTH` (value: `'shape_attributes.length'`)
+
+* `SHAPE_ATTRIBUTES_DOT_SPEED` (value: `'shape_attributes.speed'`)
+
+* `SHAPE_ATTRIBUTES_DOT_SPEED_LIMIT` (value: `'shape_attributes.speed_limit'`)
+
+* `SHAPE_ATTRIBUTES_DOT_CONGESTION` (value: `'shape_attributes.congestion'`)
+
+* `SHAPE_ATTRIBUTES_DOT_CLOSURE` (value: `'shape_attributes.closure'`)
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

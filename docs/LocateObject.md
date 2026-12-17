@@ -10,6 +10,8 @@ Name | Type | Description | Notes
 **input_lon** | **float** | The input (searched) longitude. | [optional] 
 **nodes** | [**List[LocateNode]**](LocateNode.md) |  | [optional] 
 **edges** | [**List[LocateEdge]**](LocateEdge.md) |  | [optional] 
+**filtered_edges** | [**List[LocateEdge]**](LocateEdge.md) | Nearby edges are sometimes filtered out based on heading or &#x60;search_filter.level&#x60;. This array lists the rejects, if any. | [optional] 
+**reason** | **str** | In verbose output, the reason no results could be returned for the input location. | [optional] 
 
 ## Example
 

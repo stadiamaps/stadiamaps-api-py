@@ -6,7 +6,7 @@ For more information about the API, please visit [https://docs.stadiamaps.com](h
 
 ## Requirements.
 
-Python 3.8+
+Python 3.10+
 
 ## Installation & Usage
 

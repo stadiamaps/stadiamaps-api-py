@@ -1,5 +1,6 @@
 # CostingOptions
 
+Costing options by vehicle type.
 
 ## Properties
 

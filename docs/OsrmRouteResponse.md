@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **code** | **str** |  | 
 **message** | **str** |  | [optional] 
 **data_version** | **str** |  | [optional] 
+**warnings** | [**List[Warning]**](Warning.md) |  | [optional] 
 **waypoints** | [**List[OsrmWaypoint]**](OsrmWaypoint.md) |  | [optional] 
 **routes** | [**List[OsrmRoute]**](OsrmRoute.md) |  | [optional] 
 

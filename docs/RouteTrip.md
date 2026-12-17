@@ -12,6 +12,8 @@ Name | Type | Description | Notes
 **locations** | [**List[RoutingResponseWaypoint]**](RoutingResponseWaypoint.md) |  | 
 **legs** | [**List[RouteLeg]**](RouteLeg.md) |  | 
 **summary** | [**RouteSummary**](RouteSummary.md) |  | 
+**linear_references** | **List[str]** | Base64-encoded OpenLR references for matched graph edges, when requested. | [optional] 
+**warnings** | [**List[Warning]**](Warning.md) |  | [optional] 
 
 ## Example
 

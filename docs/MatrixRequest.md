@@ -15,6 +15,7 @@ Name | Type | Description | Notes
 **costing_options** | [**CostingOptions**](CostingOptions.md) |  | [optional] 
 **date_time** | [**TimeConstraintV1**](TimeConstraintV1.md) | Time-dependent routing constraint applied globally. Cannot be combined with per-waypoint &#x60;date_time&#x60; on sources/targets. | [optional] 
 **matrix_locations** | **int** | Only applicable to one-to-many or many-to-one requests. This defaults to all locations. When specified explicitly, this option allows a partial result to be returned. This is basically equivalent to \&quot;find the closest/best locations out of the full set.\&quot; This can have a dramatic improvement for large requests. | [optional] 
+**linear_cost_factors** | [**List[LinearCostFactorsInner]**](LinearCostFactorsInner.md) | Adjusts the cost of traversing roads matched to each input line. Factors above 1 discourage traversal. Factors below 1 favor traversal where the backend permits them. An omitted factor defaults to 1. Current road closures can affect how Valhalla matches line endpoints, regardless of the request&#39;s traffic profile. | [optional] 
 
 ## Example
 

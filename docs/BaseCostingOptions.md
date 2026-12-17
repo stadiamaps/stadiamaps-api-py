@@ -1,5 +1,6 @@
 # BaseCostingOptions
 
+Base costing options common to all vehicle types.
 
 ## Properties
 
@@ -12,15 +13,17 @@ Name | Type | Description | Notes
 **country_crossing_penalty** | **int** | A penalty applied to transitions to international border crossings. This penalty can be used to reduce the likelihood of suggesting a route with border crossings unless absolutely necessary. | [optional] [default to 0]
 **service_penalty** | **int** | A penalty applied to transitions to service roads. This penalty can be used to reduce the likelihood of suggesting a route with service roads unless absolutely necessary. The default penalty is 15 for cars, busses, motor scooters, and motorcycles; and zero for others. | [optional] 
 **service_factor** | **float** | A factor that multiplies the cost when service roads are encountered. The default is 1.2 for cars and busses, and 1 for trucks, motor scooters, and motorcycles. | [optional] [default to 1]
+**destination_only_penalty** | **float** | A penalty in seconds for entering a road marked for destination access only. | [optional] 
 **use_living_streets** | **float** | A measure of willingness to take living streets. Values near 0 attempt to avoid them, and values near 1 will favour them. Note that as some routes may be impossible without living streets, 0 does not guarantee avoidance of them. The default value is 0 for trucks; 0.1 for other motor vehicles; 0.5 for bicycles; and 0.6 for pedestrians. | [optional] 
 **use_ferry** | **float** | A measure of willingness to take ferries. Values near 0 attempt to avoid ferries, and values near 1 will favour them. Note that as some routes may be impossible without ferries, 0 does not guarantee avoidance of them. | [optional] [default to 0.5]
 **ignore_restrictions** | **bool** | If set to true, ignores any restrictions (eg: turn and conditional restrictions). Useful for matching GPS traces to the road network regardless of restrictions. | [optional] 
 **ignore_non_vehicular_restrictions** | **bool** | If set to true, ignores most restrictions (eg: turn and conditional restrictions), but still respects restrictions that impact vehicle safety such as weight and size. | [optional] 
 **ignore_oneways** | **bool** | If set to true, ignores directional restrictions on roads. Useful for matching GPS traces to the road network regardless of restrictions. | [optional] 
+**ignore_construction** | **bool** | Allows routing across roads that are marked as under construction. | [optional] [default to False]
 **private_access_penalty** | **float** | A penalty (in seconds) for accessing private roads. | [optional] [default to 450]
 **alley_penalty** | **float** | A penalty (in seconds) for using alleys. | [optional] 
-**rail_ferry_cost** | **int** | The estimated cost (in seconds) when a rail ferry is encountered. Only applies to costing models that support rail ferries (auto, truck, motorcycle). | [optional] [default to 300]
-**use_rail_ferry** | **float** | A measure of willingness to take rail ferries. Values near 0 attempt to avoid rail ferries, and values near 1 will favor them. Note that as some routes may be impossible without rail ferries, 0 does not guarantee avoidance of them. Only applies to auto, truck, and motorcycle costing. | [optional] [default to 0.4]
+**rail_ferry_cost** | **int** | The estimated cost (in seconds) when a rail ferry is encountered. Applies to auto, bus, taxi, and truck costing. | [optional] [default to 300]
+**use_rail_ferry** | **float** | A measure of willingness to take rail ferries. Values near 0 attempt to avoid rail ferries, and values near 1 will favor them. Note that as some routes may be impossible without rail ferries, 0 does not guarantee avoidance of them. Applies to auto, bus, taxi, and truck costing. | [optional] [default to 0.4]
 **ignore_access** | **bool** | If set to true, ignores access restrictions for the route. | [optional] [default to False]
 **ferry_cost** | **int** | The estimated cost (in seconds) when a ferry is encountered. | [optional] [default to 300]
 

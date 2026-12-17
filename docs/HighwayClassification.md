@@ -8,7 +8,7 @@ Name | Type | Description | Notes
 **internal** | **bool** | Is the edge internal to an intersection? | [optional] 
 **link** | **bool** | Is the edge a ramp or turn channel? | [optional] 
 **surface** | **str** | A representation of the smoothness of the highway. This is used for costing and access checks based on the vehicle type. | [optional] 
-**use** | **str** |  | [optional] 
+**use** | [**EdgeUse**](EdgeUse.md) |  | [optional] 
 **classification** | **str** | The classification/importance of the road/path. Used for a variety of purposes including fallback speed estimation and access for certain vehicle types. | [optional] 
 
 ## Example

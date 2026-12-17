@@ -95,7 +95,7 @@ Name | Type | Description  | Notes
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **map_match**
-> MapMatchRouteResponse map_match(map_match_request=map_match_request)
+> MapMatch200Response map_match(map_match_request=map_match_request)
 
 Match a recorded route to the road network.
 
@@ -107,8 +107,8 @@ The map matching API transforms a recorded route into navigation instructions li
 
 ```python
 import stadiamaps
+from stadiamaps.models.map_match200_response import MapMatch200Response
 from stadiamaps.models.map_match_request import MapMatchRequest
-from stadiamaps.models.map_match_route_response import MapMatchRouteResponse
 from stadiamaps.rest import ApiException
 from pprint import pprint
 
@@ -155,7 +155,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**MapMatchRouteResponse**](MapMatchRouteResponse.md)
+[**MapMatch200Response**](MapMatch200Response.md)
 
 ### Authorization
 
@@ -170,7 +170,7 @@ Name | Type | Description  | Notes
 
 | Status code | Description | Response headers |
 |-------------|-------------|------------------|
-**200** | The matched route(s), which looks more or less like a normal route response, optionally with a &#x60;linear_references&#x60; key. |  -  |
+**200** | Matched routes in Valhalla JSON or OSRM format, optionally with linear references. |  -  |
 **400** | Bad request; more details will be included |  -  |
 **500** | An internal parse error occurred; more details will be included |  -  |
 
@@ -427,6 +427,7 @@ Name | Type | Description  | Notes
 Calculate a time distance matrix for use in an optimizer.
 
 The time distance matrix API lets you compare travel times between a set of possible start and end points.
+
 See https://docs.stadiamaps.com/limits/ for documentation of our latest limits.
 
 ### Example

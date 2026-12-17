@@ -13,8 +13,9 @@ Name | Type | Description | Notes
 **contours** | [**List[Contour]**](Contour.md) |  | 
 **polygons** | **bool** | If true, the generated GeoJSON will use polygons. The default is to use LineStrings. Polygon output makes it easier to render overlapping areas in some visualization tools (such as MapLibre renderers). | [optional] [default to False]
 **denoise** | **float** | A value in the range [0, 1] which will be used to smooth out or remove smaller contours. A value of 1 will only return the largest contour for a given time value. A value of 0.5 drops any contours that are less than half the area of the largest contour in the set of contours for that same time value. | [optional] [default to 1]
-**generalize** | **float** | The value in meters to be used as a tolerance for Douglas-Peucker generalization. | [optional] [default to 200.0]
+**generalize** | **float** | The value in meters to be used as a tolerance for Douglas-Peucker generalization. When omitted, Valhalla chooses a tolerance based on the isochrone grid. | [optional] 
 **show_locations** | **bool** | If true, then the output GeoJSON will include the input locations as two MultiPoint features: one for the exact input coordinates, and a second for the route network node location that the point was snapped to. | [optional] [default to False]
+**reverse** | **bool** | Expands toward the provided locations to show where a trip could start. An arrive-at time also selects reverse expansion. | [optional] [default to False]
 
 ## Example
 

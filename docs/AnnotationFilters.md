@@ -6,7 +6,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **action** | **str** |  | [optional] 
-**attributes** | **List[str]** | A set of granular attributes to include between every pair of coordinates along the route. This can significantly increase the response size. | [optional] 
+**attributes** | **List[str]** | A set of granular attributes to include between every pair of coordinates along the route. This can significantly increase the response size. Congestion and closures require a routing request that uses live traffic. | [optional] 
 
 ## Example
 

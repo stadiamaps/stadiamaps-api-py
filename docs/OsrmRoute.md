@@ -10,6 +10,8 @@ Name | Type | Description | Notes
 **geometry** | **str** | An encoded polyline (https://developers.google.com/maps/documentation/utilities/polylinealgorithm). Note that the polyline is encoded with 6 digits of precision rather than the default 5! | 
 **weight** | **float** | The total cost of the route computed by the routing engine. | [optional] 
 **weight_name** | **str** | The routing profile (costing) used for the route. | [optional] 
+**voice_locale** | [**RoutingLanguages**](RoutingLanguages.md) |  | [optional] [default to RoutingLanguages.EN_MINUS_US]
+**linear_references** | **List[str]** | Base64-encoded OpenLR location references, one per graph edge in traversal order. This is only included for requests with &#x60;linear_references&#x60; set to &#x60;true&#x60;. | [optional] 
 **legs** | [**List[OsrmRouteLeg]**](OsrmRouteLeg.md) |  | 
 
 ## Example

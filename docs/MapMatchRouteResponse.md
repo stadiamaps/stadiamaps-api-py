@@ -8,7 +8,6 @@ Name | Type | Description | Notes
 **id** | **str** | An identifier to disambiguate requests (echoed by the server). | [optional] 
 **trip** | [**RouteTrip**](RouteTrip.md) |  | 
 **alternates** | [**List[RouteResponseAlternatesInner]**](RouteResponseAlternatesInner.md) |  | [optional] 
-**linear_references** | **List[str]** |  | [optional] 
 
 ## Example
 

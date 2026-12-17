@@ -1,0 +1,43 @@
+{
+  "code": "Ok",
+  "matchings": [
+    {
+      "confidence": 1.0,
+      "distance": 315.797,
+      "duration": 133.811,
+      "geometry": "c|vjpBwbgen@}@wRo@qWjAs@t@c@TyDDmBL{A|@uJfE}b@q@}D`Gih@_HiCuHoHuDoD{@y@yGsIaOwRuH_JgIiJoI_J",
+      "legs": [
+        {
+          "admins": [
+            {
+              "iso_3166_1": "EE",
+              "iso_3166_1_alpha3": "EST"
+            }
+          ],
+          "distance": 315.797,
+          "duration": 133.811,
+          "steps": [],
+          "summary": "",
+          "via_waypoints": [],
+          "weight": 202.176
+        }
+      ],
+      "weight": 202.176,
+      "weight_name": "auto"
+    }
+  ],
+  "tracepoints": [
+    {
+      "alternatives_count": 0,
+      "distance": 1.157,
+      "location": [
+        24.743996,
+        59.43701
+      ],
+      "matchings_index": 0,
+      "name": "",
+      "waypoint_index": 0
+    },
+    null
+  ]
+}

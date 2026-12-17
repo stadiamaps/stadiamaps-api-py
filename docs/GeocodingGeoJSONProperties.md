@@ -11,7 +11,7 @@ Name | Type | Description | Notes
 **layer** | **str** | The data layer containing the place (e.g. \&quot;address\&quot; or \&quot;venue\&quot;). | [optional] 
 **source** | **str** | The ID of the data source that the result came from. | [optional] 
 **name** | **str** | The name of the place, the street address including house number, or label of similar relevance. If your app is localized to a specific region, you may get better display results by combining name, locality OR region (or neither?), and postal code together in the local format. Experiment with what works best for your use case. | [optional] 
-**accuracy** | **str** | The accuracy of the geographic coordinates in the result. This value is a property of the result itself and won&#39;t change based on the query. A point result means that the record can reasonably be represented by a single geographic point. Addresses, venues, or interpolated addresses usually have point accuracy. Larger areas, such as a city or country, cannot be represented by a single point, so a centroid is given instead. | [optional] 
+**accuracy** | **str** | The accuracy of the geographic coordinates in the result. This value is a property of the result itself and won&#39;t change based on the query.  A point result means that the record can reasonably be represented by a single geographic point. Addresses, venues, or interpolated addresses usually have point accuracy.  Larger areas, such as a city or country, cannot be represented by a single point, so a centroid is given instead. | [optional] 
 **addendum** | [**GeocodingGeoJSONPropertiesAddendum**](GeocodingGeoJSONPropertiesAddendum.md) |  | [optional] 
 **continent** | **str** |  | [optional] 
 **continent_gid** | **str** |  | [optional] 

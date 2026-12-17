@@ -11,9 +11,13 @@ Name | Type | Description | Notes
 **osm_changeset** | **int** |  | [optional] 
 **shape** | **str** | The encoded polyline (https://developers.google.com/maps/documentation/utilities/polylinealgorithm) of the matched path. | [optional] 
 **confidence_score** | **float** |  | [optional] 
+**elevation** | **List[float]** | Elevation along the matched path, in meters or feet depending on the requested units. | [optional] 
+**elevation_interval** | **float** | Distance between elevation samples, in meters or feet depending on the requested units. | [optional] 
+**shape_attributes** | [**TraceShapeAttributes**](TraceShapeAttributes.md) |  | [optional] 
 **id** | **str** | An identifier to disambiguate requests (echoed by the server). | [optional] 
 **units** | [**RoutingLongUnits**](RoutingLongUnits.md) |  | [optional] [default to RoutingLongUnits.KILOMETERS]
 **alternate_paths** | [**List[TraceAttributesBaseResponse]**](TraceAttributesBaseResponse.md) | Alternate paths, if any, that were not classified as the best match. | [optional] 
+**warnings** | [**List[Warning]**](Warning.md) |  | [optional] 
 
 ## Example
 

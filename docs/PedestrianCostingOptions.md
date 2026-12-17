@@ -1,10 +1,13 @@
 # PedestrianCostingOptions
 
+Costing options for pedestrian routing.
 
 ## Properties
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**destination_only_penalty** | **float** | A penalty in seconds for entering a road marked for destination access only. | [optional] 
+**ignore_construction** | **bool** | Allows routing across roads that are marked as under construction. | [optional] [default to False]
 **walking_speed** | **float** | Walking speed in kph. | [optional] [default to 5.1]
 **walkway_factor** | **float** | A factor that multiplies the cost when walkways are encountered. | [optional] [default to 1]
 **sidewalk_factor** | **float** | A factor that multiplies the cost when sidewalks are encountered. | [optional] [default to 1]
@@ -24,7 +27,7 @@ Name | Type | Description | Notes
 **type** | [**PedestrianType**](PedestrianType.md) |  | [optional] 
 **max_distance** | **int** | Maximum total walking distance (in meters). Defaults to 100,000 for foot, 10,000 for wheelchair. | [optional] 
 **max_grade** | **int** | Maximum grade (steepness) as a percentage. Defaults to 90 for foot, 12 for wheelchair. | [optional] 
-**mode_factor** | **float** | A factor that modifies the cost when transitioning between travel modes. Setting this value higher than 1 will avoid walking, while setting it lower than 1 will prefer walking. | [optional] [default to 1.5]
+**mode_factor** | **float** | A factor that modifies the cost when transitioning between travel modes.  Setting this value higher than 1 will avoid walking, while setting it lower than 1 will prefer walking. | [optional] [default to 1.5]
 **elevator_penalty** | **int** | A penalty (in seconds) for using an elevator. | [optional] [default to 5]
 
 ## Example

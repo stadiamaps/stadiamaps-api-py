@@ -10,6 +10,7 @@ Name | Type | Description | Notes
 **weight** | **List[int]** |  | [optional] 
 **speed** | **List[float]** | The estimated speed of travel between each pair of coordinates in meters/sec. | [optional] 
 **maxspeed** | [**List[OsrmSpeedLimit]**](OsrmSpeedLimit.md) |  | [optional] 
+**congestion** | **List[int]** | Live traffic congestion between consecutive shape points. Zero indicates unknown congestion. | [optional] 
 
 ## Example
 

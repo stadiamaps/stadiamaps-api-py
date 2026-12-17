@@ -11,6 +11,14 @@ Name | Type | Description | Notes
 **max_lat** | **float** | The maximum latitude of the bounding box containing the route. | 
 **min_lon** | **float** | The minimum longitude of the bounding box containing the route. | 
 **max_lon** | **float** | The maximum longitude of the bounding box containing the route. | 
+**cost** | **float** | The routing cost computed for the route or leg. | 
+**has_time_restrictions** | **bool** | Whether the route or leg includes a time restriction. | 
+**has_toll** | **bool** | Whether the route or leg includes a toll road. | 
+**has_highway** | **bool** | Whether the route or leg includes a highway. | 
+**has_ferry** | **bool** | Whether the route or leg includes a ferry. | 
+**admins** | [**List[AdminRegion]**](AdminRegion.md) | Administrative regions visited along the leg, when &#x60;admin_crossings&#x60; is requested. | [optional] 
+**admin_crossings** | [**List[RouteSummaryAdminCrossingsInner]**](RouteSummaryAdminCrossingsInner.md) | Administrative boundaries crossed along the leg, included when requested and the leg has multiple regions. | [optional] 
+**level_changes** | **List[List[object]]** | Pairs of a shape index and a floor level, included when the leg has level-change data. | [optional] 
 
 ## Example
 

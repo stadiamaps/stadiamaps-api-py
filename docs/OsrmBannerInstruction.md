@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **distance_along_geometry** | **float** | How far (in meters) from the upcoming maneuver the instruction should start being displayed. | 
 **primary** | [**OsrmBannerContent**](OsrmBannerContent.md) |  | 
 **secondary** | [**OsrmBannerContent**](OsrmBannerContent.md) |  | [optional] 
+**sub** | [**OsrmBannerContent**](OsrmBannerContent.md) | Optional lane guidance for the upcoming maneuver in &#x60;components&#x60; of type &#x60;lane&#x60;. | [optional] 
 
 ## Example
 

@@ -11,6 +11,9 @@ Name | Type | Description | Notes
 **osm_changeset** | **int** |  | [optional] 
 **shape** | **str** | The encoded polyline (https://developers.google.com/maps/documentation/utilities/polylinealgorithm) of the matched path. | [optional] 
 **confidence_score** | **float** |  | [optional] 
+**elevation** | **List[float]** | Elevation along the matched path, in meters or feet depending on the requested units. | [optional] 
+**elevation_interval** | **float** | Distance between elevation samples, in meters or feet depending on the requested units. | [optional] 
+**shape_attributes** | [**TraceShapeAttributes**](TraceShapeAttributes.md) |  | [optional] 
 
 ## Example
 

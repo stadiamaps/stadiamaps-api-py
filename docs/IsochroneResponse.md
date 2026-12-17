@@ -8,6 +8,7 @@ Name | Type | Description | Notes
 **id** | **str** |  | [optional] 
 **features** | [**List[IsochroneFeature]**](IsochroneFeature.md) |  | 
 **type** | **str** |  | 
+**warnings** | [**List[Warning]**](Warning.md) |  | [optional] 
 
 ## Example
 

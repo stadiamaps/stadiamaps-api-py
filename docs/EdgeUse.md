@@ -28,6 +28,8 @@ The use for the edge.
 
 * `SERVICE_ROAD` (value: `'service_road'`)
 
+* `CYCLE_STREET` (value: `'cycle_street'`)
+
 * `CYCLEWAY` (value: `'cycleway'`)
 
 * `MOUNTAIN_BIKE` (value: `'mountain_bike'`)
@@ -36,11 +38,19 @@ The use for the edge.
 
 * `FOOTWAY` (value: `'footway'`)
 
+* `ELEVATOR` (value: `'elevator'`)
+
 * `STEPS` (value: `'steps'`)
+
+* `LADDER` (value: `'ladder'`)
+
+* `ESCALATOR` (value: `'escalator'`)
 
 * `PATH` (value: `'path'`)
 
 * `PEDESTRIAN` (value: `'pedestrian'`)
+
+* `PLATFORM` (value: `'platform'`)
 
 * `PEDESTRIAN_CROSSING` (value: `'pedestrian_crossing'`)
 
@@ -65,6 +75,8 @@ The use for the edge.
 * `PLATFORM_CONNECTION` (value: `'platform_connection'`)
 
 * `TRANSIT_CONNECTION` (value: `'transit_connection'`)
+
+* `CONSTRUCTION` (value: `'construction'`)
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

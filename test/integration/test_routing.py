@@ -258,7 +258,7 @@ class TestRouting(unittest.TestCase):
                 units=stadiamaps.DistanceUnit.MI,
                 linear_references=True,
             )
-            res = api_instance.map_match(req)
+            res = api_instance.map_match(req).actual_instance
             self.assertEqual(req.id, res.id)
             self.assertEqual(0, res.trip.status)
             self.assertEqual("miles", res.trip.units)

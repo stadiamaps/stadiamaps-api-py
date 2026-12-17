@@ -13,6 +13,7 @@ Name | Type | Description | Notes
 **annotation** | [**OsrmAnnotation**](OsrmAnnotation.md) |  | [optional] 
 **via_waypoints** | [**List[OsrmViaWaypoint]**](OsrmViaWaypoint.md) | Indicates which waypoints are passed through rather than creating a new leg. | [optional] 
 **admins** | [**List[OsrmAdmin]**](OsrmAdmin.md) | Administrative regions visited along the leg. | [optional] 
+**closures** | [**List[OsrmRouteLegClosuresInner]**](OsrmRouteLegClosuresInner.md) | Closures along the leg (requires a traffic-influenced routing profile). | [optional] 
 
 ## Example
 
